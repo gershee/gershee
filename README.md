@@ -1,4 +1,4 @@
-### Hi, I'm Daniel "Gersh" Gerstenhaber 👋
+### Hi, I'm gersh 👋
 
 **Founder & AI Engineer at [Gersh Labs](https://gershlabs.dev).** I design, build, evaluate and operate AI agent systems in production, from architecture to evals to shipping. Brooklyn, NY.
 
